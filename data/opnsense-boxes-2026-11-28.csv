@@ -1,0 +1,20 @@
+name,brand,model,cpu,ethernet_ports,port_speed,network_controller,fanless,cores,max_ram,aes_ni,idle_power,url
+"ANDAQI RN06",ANDAQI,RN06,"Intel Core i5-12500H",6,"10G SFP+ + 2.5G",,,12,,Yes,,https://www.homeswitches.com/opnsense-boxes/andaqi-rn06/
+"Ayemlpoi N100 6x 2.5G",Ayemlpoi,"N100 6x 2.5G","Intel N100",6,2.5G,"Intel I226-V",Yes,4,,Yes,,https://www.homeswitches.com/opnsense-boxes/ayemlpoi-n100-6x-25g/
+"Glovary N150 6x 2.5G",Glovary,"N150 6x 2.5G","Intel N150",6,2.5G,"Intel I226-V",Yes,4,,Yes,,https://www.homeswitches.com/opnsense-boxes/glovary-n150-6x-25g/
+"HKUXZR N100 2x SFP+ 2x 2.5G",HKUXZR,"N100 2x SFP+ 2x 2.5G","Intel N100",4,"10G SFP+ + 2.5G","Intel 82599ES + Intel I226-V",,4,,Yes,,https://www.homeswitches.com/opnsense-boxes/hkuxzr-n100-2x-sfp-2x-25g/
+"MOGINSOK 8505 2x SFP+ 4x 2.5G",MOGINSOK,"8505 2x SFP+ 4x 2.5G","Intel Pentium Gold 8505",6,"10G SFP+ + 2.5G","Intel 10G (model not stated) + Intel I226-V",,5,,Yes,,https://www.homeswitches.com/opnsense-boxes/moginsok-8505-2x-sfp-4x-25g/
+"MOGINSOK Core Ultra 5 125H 4x SFP+",MOGINSOK,"Core Ultra 5 125H 4x SFP+","Intel Core Ultra 5 125H",4,"10G SFP+","Intel X710",,14,,Yes,,https://www.homeswitches.com/opnsense-boxes/moginsok-core-ultra-5-125h-4x-sfp/
+"OakNode DKT-8505ES",OakNode,DKT-8505ES,"Intel Pentium Gold 8505",6,"10G SFP+ + 2.5G","Intel I226-V (SFP+ chip not stated)",,5,,Yes,,https://www.homeswitches.com/opnsense-boxes/oaknode-dkt-8505es/
+"OakNode i5-8250U 6x 2.5G",OakNode,"i5-8250U 6x 2.5G","Intel Core i5-8250U",6,2.5G,"Intel I226-V",,4,,Yes,,https://www.homeswitches.com/opnsense-boxes/oaknode-i5-8250u-6x-25g/
+"Protectli Vault FW4B",Protectli,FW4B,"Intel Celeron J3160",4,1G,"Intel 1G (chip not named by Protectli)",Yes,4,"8 GB",Yes,,https://www.homeswitches.com/opnsense-boxes/protectli-vault-fw4b/
+"Protectli Vault FW4C",Protectli,FW4C,"Intel Pentium J3710",4,2.5G,"Intel I226-V",Yes,4,"8 GB",Yes,,https://www.homeswitches.com/opnsense-boxes/protectli-vault-fw4c/
+"Protectli Vault V1210",Protectli,V1210,"Intel N5105",2,2.5G,"Intel I226-V",Yes,4,"4 GB",Yes,,https://www.homeswitches.com/opnsense-boxes/protectli-vault-v1210/
+"Protectli Vault V1610",Protectli,V1610,"Intel N6005",6,2.5G,"Intel I226-V",Yes,4,"16 GB",Yes,,https://www.homeswitches.com/opnsense-boxes/protectli-vault-v1610/
+"Qotom Q30851GE",Qotom,Q30851GE,,8,1G,"Intel I211-AT / I210-AT",,,,,,https://www.homeswitches.com/opnsense-boxes/qotom-q30851ge/
+"UDPTCP i3-1215U 6x 2.5G",UDPTCP,"i3-1215U 6x 2.5G","Intel Core i3-1215U",6,2.5G,"Intel I226-V",Yes,6,,Yes,,https://www.homeswitches.com/opnsense-boxes/udptcp-i3-1215u-6x-25g/
+"UDPTCP i7-13620H 4x SFP+ 4x 2.5G",UDPTCP,"i7-13620H 4x SFP+ 4x 2.5G","Intel Core i7-13620H",8,"10G SFP+ + 2.5G","Intel X710 + Intel I226-V",Yes,10,,Yes,,https://www.homeswitches.com/opnsense-boxes/udptcp-i7-13620h-4x-sfp-4x-25g/
+"UDPTCP N100 4x 2.5G",UDPTCP,"N100 4x 2.5G","Intel N100",4,2.5G,"Intel I226-V",,4,,Yes,,https://www.homeswitches.com/opnsense-boxes/udptcp-n100-4x-25g/
+"UDPTCP N150 2x SFP+ 3x 2.5G",UDPTCP,"N150 2x SFP+ 3x 2.5G","Intel N150",5,"10G SFP+ + 2.5G","Intel 82599ES + Intel I226-V",,4,,Yes,,https://www.homeswitches.com/opnsense-boxes/udptcp-n150-2x-sfp-3x-25g/
+"UDPTCP N305 2x SFP+ 3x 2.5G",UDPTCP,"N305 2x SFP+ 3x 2.5G","Intel Core i3-N305",5,"10G SFP+ + 2.5G","Intel 82599ES + Intel I226-V",,8,,Yes,,https://www.homeswitches.com/opnsense-boxes/udptcp-n305-2x-sfp-3x-25g/
+"UDPTCP Ryzen R2314 4x 2.5G",UDPTCP,"Ryzen R2314 4x 2.5G","AMD Ryzen Embedded R2314",4,2.5G,"Intel I226-V",,4,,Yes,,https://www.homeswitches.com/opnsense-boxes/udptcp-ryzen-r2314-4x-25g/

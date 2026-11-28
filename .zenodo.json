@@ -1,0 +1,34 @@
+{
+  "title": "OPNsense Hardware Dataset: firewall boxes, network cards and SFP+ modules",
+  "upload_type": "dataset",
+  "description": "<p>Open dataset of OPNsense and pfSense hardware: 19 firewall boxes (CPU, Ethernet ports, port speed, network controller, fanless, max RAM, AES-NI), 29 network cards (speed, ports, interface, chipset, FreeBSD driver support) and 19 SFP+ modules (type, reach, connector, vendor coding). CSV and JSON.</p><p>Maintained at <a href=\"https://www.homeswitches.com/data/\">homeswitches.com/data/</a>, where the same data powers sortable comparison tables. Prices are not included.</p>",
+  "creators": [
+    {
+      "name": "HomeSwitches"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "OPNsense",
+    "pfSense",
+    "firewall hardware",
+    "network card",
+    "SFP+",
+    "FreeBSD",
+    "homelab",
+    "dataset"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.homeswitches.com/data/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/deeddy/opnsense-hardware-data",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

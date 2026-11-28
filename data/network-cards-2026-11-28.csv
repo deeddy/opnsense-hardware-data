@@ -1,0 +1,30 @@
+name,brand,model,speed,ports,interface,chipset,freebsd_opnsense_driver,url
+"10Gtek 82599EN 1x SFP+",10Gtek,"82599EN 1x SFP+","10G SFP+",1,"PCIe 2.0","Intel 82599EN",Yes,https://www.homeswitches.com/network-cards/10gtek-82599en-1x-sfp/
+"10Gtek 82599ES 2x SFP+",10Gtek,"82599ES 2x SFP+","10G SFP+",2,"PCIe 2.0 x8","Intel 82599ES",Yes,https://www.homeswitches.com/network-cards/10gtek-82599es-2x-sfp/
+"10Gtek X540 2x RJ45",10Gtek,"X540 2x RJ45",10GBASE-T,2,"PCIe 2.1 x8","Intel X540",Yes,https://www.homeswitches.com/network-cards/10gtek-x540-2x-rj45/
+"10Gtek X550 1x RJ45",10Gtek,"X550 1x RJ45",10GBASE-T,1,,"Intel X550",Yes,https://www.homeswitches.com/network-cards/10gtek-x550-1x-rj45/
+"10Gtek X550-AT2 2x RJ45",10Gtek,"X550-AT2 2x RJ45",10GBASE-T,2,"PCIe 3.0 x4","Intel X550-AT2",Yes,https://www.homeswitches.com/network-cards/10gtek-x550-at2-2x-rj45/
+"10Gtek X710-BM2 2x SFP+",10Gtek,"X710-BM2 2x SFP+","10G SFP+",2,"PCIe 3.0 x8","Intel X710-BM2",Yes,https://www.homeswitches.com/network-cards/10gtek-x710-bm2-2x-sfp/
+"10Gtek XL710-BM1 4x SFP+",10Gtek,"XL710-BM1 4x SFP+","10G SFP+",4,"PCIe 3.0 x8","Intel XL710-BM1",Yes,https://www.homeswitches.com/network-cards/10gtek-xl710-bm1-4x-sfp/
+"ASUS XG-C100C V2",ASUS,"XG-C100C V2",10GBASE-T,1,"PCIe 3.0 x2","Marvell AQtion (model not stated by ASUS)",Partial,https://www.homeswitches.com/network-cards/asus-xg-c100c-v2/
+"ASUS XG-C100F",ASUS,XG-C100F,"10G SFP+",1,"PCIe 3.0 x4",,,https://www.homeswitches.com/network-cards/asus-xg-c100f/
+"GLOTRENDS ST7419",GLOTRENDS,ST7419,2.5G,4,"PCIe x4","Intel I226-V",Yes,https://www.homeswitches.com/network-cards/glotrends-st7419/
+"GLOTRENDS ST7470",GLOTRENDS,ST7470,2.5G,2,"PCIe x1","Intel I226-V",Yes,https://www.homeswitches.com/network-cards/glotrends-st7470/
+"Intel I226-T1",Intel,I226-T1,2.5G,1,"PCIe 2.1 x1","Intel I226",Yes,https://www.homeswitches.com/network-cards/intel-i226-t1/
+"Intel X520-DA2",Intel,X520-DA2,"10G SFP+",2,"PCIe 2.0 x8","Intel 82599ES",Yes,https://www.homeswitches.com/network-cards/intel-x520-da2/
+"Intel X550-T2",Intel,X550-T2,10GBASE-T,2,"PCIe 3.0 x4","Intel X550-AT2",Yes,https://www.homeswitches.com/network-cards/intel-x550-t2/
+"Intel X710-DA2",Intel,X710-DA2,"10G SFP+",2,"PCIe 3.0 x8","Intel X710-BM2",Yes,https://www.homeswitches.com/network-cards/intel-x710-da2/
+"Intel X710-DA4",Intel,X710-DA4,"10G SFP+",4,"PCIe 3.0 x8","Intel XL710-BM1",Yes,https://www.homeswitches.com/network-cards/intel-x710-da4/
+"Intel X710-T2L",Intel,X710-T2L,10GBASE-T,2,"PCIe 3.0 x8","Intel X710-AT2",Yes,https://www.homeswitches.com/network-cards/intel-x710-t2l/
+"Mellanox ConnectX-3 MCX311A-XCAT",Mellanox,MCX311A-XCAT,"10G SFP+",1,"PCIe 3.0 x4","Mellanox ConnectX-3",Partial,https://www.homeswitches.com/network-cards/mellanox-connectx-3-mcx311a-xcat/
+"Mellanox ConnectX-3 MCX312A-XCBT",Mellanox,MCX312A-XCBT,"10G SFP+",2,"PCIe 3.0 x8","Mellanox ConnectX-3",Partial,https://www.homeswitches.com/network-cards/mellanox-connectx-3-mcx312a-xcbt/
+"Mellanox ConnectX-4 Lx MCX4121A-ACAT",Mellanox,MCX4121A-ACAT,"25G SFP28",2,"PCIe 3.0 x8","Mellanox ConnectX-4 Lx",Yes,https://www.homeswitches.com/network-cards/mellanox-connectx-4-lx-mcx4121a-acat/
+"Mellanox ConnectX-4 Lx MCX4121A-XCAT",Mellanox,MCX4121A-XCAT,"10G SFP28",2,"PCIe 3.0 x8","Mellanox ConnectX-4 Lx",Yes,https://www.homeswitches.com/network-cards/mellanox-connectx-4-lx-mcx4121a-xcat/
+"OWC Thunderbolt 4 10G Ethernet Adapter",OWC,"Thunderbolt 4 10G Ethernet Adapter",10GBASE-T,1,"Thunderbolt 4",,No,https://www.homeswitches.com/network-cards/owc-thunderbolt-4-10g-ethernet-adapter/
+"QNAP QNA-UC10G1T",QNAP,QNA-UC10G1T,10GBASE-T,1,"USB4 / Thunderbolt 3/4","Marvell AQtion AQC113",No,https://www.homeswitches.com/network-cards/qnap-qna-uc10g1t/
+"QNAP QXG-10G1T",QNAP,QXG-10G1T,10GBASE-T,1,"PCIe 3.0 x4","Marvell AQtion AQC107",Partial,https://www.homeswitches.com/network-cards/qnap-qxg-10g1t/
+"Sonnet Solo10G SFP+ Thunderbolt",Sonnet,"Solo10G SFP+","10G SFP+",1,"Thunderbolt 3",,No,https://www.homeswitches.com/network-cards/sonnet-solo10g-sfp-thunderbolt/
+"Sonnet Solo10G T5",Sonnet,"Solo10G T5",10GBASE-T,1,"Thunderbolt 5 / USB4",,No,https://www.homeswitches.com/network-cards/sonnet-solo10g-t5/
+"Supermicro AOC-STGN-i2S",Supermicro,AOC-STGN-i2S,"10G SFP+",2,"PCIe 2.0 x8","Intel 82599ES",Yes,https://www.homeswitches.com/network-cards/supermicro-aoc-stgn-i2s/
+"TP-Link TX201",TP-Link,TX201,2.5G,1,"PCIe 2.1 x1","Realtek RTL8125B (not named by TP-Link)",Partial,https://www.homeswitches.com/network-cards/tp-link-tx201/
+"TP-Link TX401",TP-Link,TX401,10GBASE-T,1,"PCIe 3.0 x4","Marvell AQtion AQC107 (not named by TP-Link)",Partial,https://www.homeswitches.com/network-cards/tp-link-tx401/

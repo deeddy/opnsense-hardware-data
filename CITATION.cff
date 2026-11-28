@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: HomeSwitches OPNsense Hardware Dataset
+message: "If you use this dataset, please cite it and link to homeswitches.com."
+type: dataset
+authors:
+  - name: HomeSwitches
+url: "https://www.homeswitches.com/data/"
+repository-code: "https://github.com/deeddy/opnsense-hardware-data"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-11-28"
+keywords:
+  - OPNsense
+  - pfSense
+  - firewall hardware
+  - network card
+  - SFP+
+  - FreeBSD
+  - homelab

@@ -1,0 +1,18 @@
+NOTICE - sources
+
+1. OPNsense hardware data and the compiled dataset
+   (c) homeswitches.com - https://www.homeswitches.com
+   Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+   See LICENSE.
+
+2. Specifications
+   Compiled from manufacturer spec sheets and product pages. Product and brand
+   names are trademarks of their respective owners.
+
+3. Trademarks
+   OPNsense, pfSense and FreeBSD are trademarks of their respective owners and
+   do not endorse this project.
+
+4. Not included
+   The OpenWrt device table shown on homeswitches.com comes from the OpenWrt
+   Table of Hardware (CC BY-SA 4.0) and is not part of this dataset.

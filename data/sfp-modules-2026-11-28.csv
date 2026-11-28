@@ -1,0 +1,20 @@
+name,brand,model,type,reach_length,connector,vendor_coding,speed,url
+"10Gtek 10GBase-LR Cisco-coded",10Gtek,"10GBase-LR Cisco-coded","LR optic",10km,"LC duplex (single-mode)",Cisco,10G,https://www.homeswitches.com/sfp-modules/10gtek-10gbase-lr-cisco-coded/
+"10Gtek 10GBase-LR Industrial 2-pack",10Gtek,"10GBase-LR Industrial 2-pack","LR optic",10km,"LC duplex (single-mode)",Cisco,10G,https://www.homeswitches.com/sfp-modules/10gtek-10gbase-lr-industrial-2-pack/
+"10Gtek 10GBase-SR Cisco-coded",10Gtek,"10GBase-SR Cisco-coded","SR optic",300m,"LC duplex (multimode)",Cisco,10G,https://www.homeswitches.com/sfp-modules/10gtek-10gbase-sr-cisco-coded/
+"10Gtek 10GBase-SR Intel-coded",10Gtek,"10GBase-SR Intel-coded","SR optic",300m,"LC duplex (multimode)",Intel,10G,https://www.homeswitches.com/sfp-modules/10gtek-10gbase-sr-intel-coded/
+"10Gtek 10GBase-T Cisco-coded",10Gtek,"10GBase-T Cisco-coded","RJ45 copper",30m,RJ45,Cisco,10G,https://www.homeswitches.com/sfp-modules/10gtek-10gbase-t-cisco-coded/
+"10Gtek SFP+ DAC 1m",10Gtek,"10Gtek SFP+ DAC 1m",DAC,1m,"SFP+ to SFP+",Cisco,10G,https://www.homeswitches.com/sfp-modules/10gtek-sfp-dac-1m/
+"10Gtek SFP+ RJ45 Multi-Gig",10Gtek,"10Gtek SFP+ RJ45 Multi-Gig","RJ45 copper",30m,RJ45,Cisco,10G,https://www.homeswitches.com/sfp-modules/10gtek-sfp-rj45-multi-gig/
+"10Gtek SFP+ DAC 0.5m",10Gtek,"SFP+ DAC 0.5m",DAC,0.5m,"SFP+ to SFP+",Cisco,10G,https://www.homeswitches.com/sfp-modules/10gtek-sfp-dac-05m/
+"10Gtek SFP+ DAC 2m",10Gtek,"SFP+ DAC 2m",DAC,2m,"SFP+ to SFP+",Cisco,10G,https://www.homeswitches.com/sfp-modules/10gtek-sfp-dac-2m/
+"10Gtek SFP+ RJ45 10GBASE-T",10Gtek,"SFP+ RJ45 10GBASE-T","RJ45 copper",30m,RJ45,HPE,10G,https://www.homeswitches.com/sfp-modules/10gtek-sfp-rj45-10gbase-t/
+"H!Fiber SFP+ DAC 1m",H!Fiber,"H!Fiber SFP+ DAC 1m",DAC,1m,"SFP+ to SFP+",Cisco,10G,https://www.homeswitches.com/sfp-modules/hfiber-sfp-dac-1m/
+"Intel E10GSFPSR",Intel,E10GSFPSR,"SR optic",,"LC duplex (multimode)",Intel,10G,https://www.homeswitches.com/sfp-modules/intel-e10gsfpsr/
+"ipolex SFP+ RJ45 Multi-Gig",ipolex,"ipolex SFP+ RJ45 Multi-Gig","RJ45 copper",30m,RJ45,Cisco,10G,https://www.homeswitches.com/sfp-modules/ipolex-sfp-rj45-multi-gig/
+"MikroTik S+RJ10",MikroTik,S+RJ10,"RJ45 copper",30m,RJ45,Generic,10G,https://www.homeswitches.com/sfp-modules/mikrotik-srj10/
+"StarTech SFPCMM1M",StarTech,SFPCMM1M,DAC,1m,"SFP+ to SFP+",Cisco,10G,https://www.homeswitches.com/sfp-modules/startech-sfpcmm1m/
+"TP-Link Omada SM5110-SR",TP-Link,SM5110-SR,"SR optic",300m,"LC duplex (multimode)",Generic,10G,https://www.homeswitches.com/sfp-modules/tp-link-omada-sm5110-sr/
+"Ubiquiti UF-MM-10G",Ubiquiti,UF-MM-10G,"SR optic",,"LC duplex (multimode)",Ubiquiti,10G,https://www.homeswitches.com/sfp-modules/ubiquiti-uf-mm-10g/
+"Wiitek SFP+ DAC 1m",Wiitek,"Wiitek SFP+ DAC 1m",DAC,1m,"SFP+ to SFP+",Ubiquiti,10G,https://www.homeswitches.com/sfp-modules/wiitek-sfp-dac-1m/
+"Wiitek SFP+ RJ45 Multi-Gig",Wiitek,"Wiitek SFP+ RJ45 Multi-Gig","RJ45 copper",30m,RJ45,Cisco,10G,https://www.homeswitches.com/sfp-modules/wiitek-sfp-rj45-multi-gig/

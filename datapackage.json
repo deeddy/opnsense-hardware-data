@@ -1,0 +1,217 @@
+{
+  "name": "opnsense-hardware-data",
+  "title": "HomeSwitches OPNsense Hardware Dataset",
+  "description": "Open dataset of OPNsense and pfSense hardware: firewall boxes, network cards with FreeBSD driver support, and SFP+ modules. CC BY 4.0.",
+  "homepage": "https://www.homeswitches.com/data/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "keywords": [
+    "opnsense",
+    "pfsense",
+    "firewall",
+    "network card",
+    "sfp+",
+    "freebsd",
+    "homelab"
+  ],
+  "resources": [
+    {
+      "name": "opnsense-boxes",
+      "title": "OPNsense / pfSense firewall boxes",
+      "path": "https://www.homeswitches.com/data/opnsense-boxes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Display name (brand + model)"
+          },
+          {
+            "name": "brand",
+            "type": "string"
+          },
+          {
+            "name": "model",
+            "type": "string"
+          },
+          {
+            "name": "cpu",
+            "type": "string"
+          },
+          {
+            "name": "ethernet_ports",
+            "type": "integer"
+          },
+          {
+            "name": "port_speed",
+            "type": "string",
+            "description": "Fastest port speed"
+          },
+          {
+            "name": "network_controller",
+            "type": "string",
+            "description": "NIC chip"
+          },
+          {
+            "name": "fanless",
+            "type": "string",
+            "description": "Yes if fanless"
+          },
+          {
+            "name": "cores",
+            "type": "integer",
+            "description": "CPU cores"
+          },
+          {
+            "name": "max_ram",
+            "type": "string"
+          },
+          {
+            "name": "aes_ni",
+            "type": "string",
+            "description": "Yes if the CPU has AES-NI"
+          },
+          {
+            "name": "idle_power",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Product page on homeswitches.com"
+          }
+        ]
+      }
+    },
+    {
+      "name": "opnsense-boxes-json",
+      "title": "OPNsense / pfSense firewall boxes (JSON, with license metadata)",
+      "path": "https://www.homeswitches.com/data/opnsense-boxes.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "network-cards",
+      "title": "Network cards (NICs)",
+      "path": "https://www.homeswitches.com/data/network-cards.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Display name (brand + model)"
+          },
+          {
+            "name": "brand",
+            "type": "string"
+          },
+          {
+            "name": "model",
+            "type": "string"
+          },
+          {
+            "name": "speed",
+            "type": "string"
+          },
+          {
+            "name": "ports",
+            "type": "integer"
+          },
+          {
+            "name": "interface",
+            "type": "string",
+            "description": "PCIe generation and lanes"
+          },
+          {
+            "name": "chipset",
+            "type": "string"
+          },
+          {
+            "name": "freebsd_opnsense_driver",
+            "type": "string",
+            "description": "Yes, Partial or No"
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Product page on homeswitches.com"
+          }
+        ]
+      }
+    },
+    {
+      "name": "network-cards-json",
+      "title": "Network cards (NICs) (JSON, with license metadata)",
+      "path": "https://www.homeswitches.com/data/network-cards.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "sfp-modules",
+      "title": "SFP+ modules and DAC cables",
+      "path": "https://www.homeswitches.com/data/sfp-modules.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Display name (brand + model)"
+          },
+          {
+            "name": "brand",
+            "type": "string"
+          },
+          {
+            "name": "model",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "DAC, SR optic, LR optic or RJ45 copper"
+          },
+          {
+            "name": "reach_length",
+            "type": "string"
+          },
+          {
+            "name": "connector",
+            "type": "string"
+          },
+          {
+            "name": "vendor_coding",
+            "type": "string",
+            "description": "Switch vendor the module is coded for, or Generic"
+          },
+          {
+            "name": "speed",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Product page on homeswitches.com"
+          }
+        ]
+      }
+    },
+    {
+      "name": "sfp-modules-json",
+      "title": "SFP+ modules and DAC cables (JSON, with license metadata)",
+      "path": "https://www.homeswitches.com/data/sfp-modules.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}
